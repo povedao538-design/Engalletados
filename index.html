@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENGALLETADOS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff8f0;
+            color: #333;
+        }
+        header {
+            background: #d2691e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #a0522d;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: rgb(209, 24, 24);
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background: url('img-engalletados.png') no-repeat center center/cover;
+            color: white;
+        }
+        .hero h1 {
+            font-size: 3em;
+            text-shadow: 2px 2px 5px #000;
+        }
+        .contenido {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            width: 300px;
+            text-align: center;
+            padding: 20px;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 12px;
+        }
+        footer {
+            background: #d2691e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🍪 ENGALLETADOS</h1>
+        <p>CON AMOR Y DULZURA</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <h1>Prueba la dulzura de nuestras galletas</h1>
+        <p>Hechas con amor y los mejores ingredientes</p>
+    </section>
+
+    <section class="contenido" id="productos">
+        <div class="card">
+            <img src="IMG-engalletados.png" alt="Galletas de chocolate">
+            <h3>Galletas de Chocolate</h3>
+            <p>Suaves, esponjosas y con trozos de chocolate.</p>
+        </div>
+        <div class="card">
+            <img src="IMG-engalletados.png" alt="Galletas de avena">
+            <h3>Galletas de Avena</h3>
+            <p>Saludables y perfectas para acompañar tu café.</p>
+        </div>
+        <div class="card">
+            <img src="IMG-engalletados.png" alt="Galletas clásicas">
+            <h3>Galletas Clásicas</h3>
+            <p>La receta tradicional que nunca falla.</p>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <p>📍 #9- a, Ac. 11 Sur #956, Bogotá, Colombia</p>
+        <p>📞 +57 3227664400</p>
+        <p>📧 1101engalletados@gmail.com</p>
+        <p>© 2025 Engalletados</p>
+    </footer>
+
+</body>
+</html>
